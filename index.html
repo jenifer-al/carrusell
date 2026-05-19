@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>CARRUSELL</title>
+</head>
+
+<body class="container w-4/5 mx-auto   bg-linear-to-r from-pink-400 to-pink-300  ">
+
+  <header class=" bg-[url(imagenes/retulo.png)] bg-[length:100%_100%] bg-center bg-no-repeat mb-8 border-dashed border-[3px] border-pink-800 rounded-3xl mt-1 overflow-hidden flex items-center justify-center 
+    
+    min-h-[80px] py-4 px-4 sm:border-8 sm:pr-16 md:py-9 md:justify-start  md:pl-20 md:border-[15px]   lg:w-full  lg:min-h-[150px] 
+
+    lg:rounded-[60px] lg:min-h-[200px] lg:py-24 lg:w-[98%] lg:max-w-[1800px] xl:pl-32 2xl:pl-40 mx-auto  ">
+
+
+    <h1 class="text-center text-pink-700 font-black break-words [-webkit-text-stroke:2px_white] text-lg xs:text-xl sm:text-3xl
+
+         md:text-left md:text-4xl md:pl-40 lg:text-6xl lg:pl-40 xl:text-7xl xl:pl-40 2xl:text-8xl 2xl:pl-40  ">
+      CARRUSELL</h1>
+
+
+
+  </header>
+
+
+  <main>
+
+
+    <div class="mt-32 border-8  border-dashed   bg-linear-to-r from-pink-500 to-pink-300   border-pink-600 rounded-3xl pt-7  w-3/5 ml-36  py-10 mb-7">
+
+      <div class="mb-8 px-12">
+        <div class="flex items-center pl-96 gap-3 mb-4">
+          <button class=  "   hover:scale-110 transition-transform "  type=" button"    onclick="iniciarAuto() "> <span class="text-pink-600 text-2xl  cursor-pointer"> ▶&#xFE0E; </span></button>
+          
+          <h2 class="text-pink-600 font-bold text-4xl" id="nombre" ></h2>
+        </div>
+
+        <div class="text-center text-white" id="descripcion" class="text-gray-300 space-y-2"></div>
+      </div>
+
+      <div class="flex flex-row justify-center items-center gap-4">
+
+        <div class="flex gap-2">
+          <button class="text-2xl text-pink-700  cursor-pointer   hover:text-white   relative z-10   " type="button" onclick="irAnicio()">«</button>
+          <button class="text-2xl text-pink-700  cursor-pointer    hover:text-white    relative z-10   " type="button" onclick="retroceder()">‹</button>
+        </div>
+
+        <div class="w-full max-w-2xl overflow-hidden rounded-lg  border border-pink-500 border-2 ">
+          <img  id="imagen" src="imagenes/gi.png" alt="Paisaje" class="w-full h-96 object-cover" />
+        </div>
+
+        <div class="flex gap-2">
+
+          <button class="text-2xl text-pink-700 cursor-pointer hover:text-white relative z-10" type="button" onclick="avanzar()">›</button>
+          <button class="text-2xl text-pink-700 cursor-pointer hover:text-white relative z-10" type="button" onclick="irAfinal()">»</button>
+        
+        </div>
+
+      </div>
+
+
+    </div>
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+  <script src="js/carrusell.js"></script>
+</body>
+
+</html>
